@@ -1,7 +1,4 @@
-# Webnangcao
-**Link source code dự án**
-
-https://github.com/BuiDuc21012492/Webnangcao/tree/master
+# Phân tích và thiết kế phần mềm
 # Mục tiêu
 - Xây dựng hệ thống quản lý công việc trực tuyến giúp tối ưu hóa quy trình làm việc.
 - Hỗ trợ admin trong việc quản lý thành viên, chức vụ và danh sách công việc.
